@@ -1,0 +1,2 @@
+﻿Konfigurasi,Silhouette Score,Davies-Bouldin Index,Jumlah Cluster,Jumlah Noise,Noise (%),Waktu IndoBERT (s),Waktu Normalisasi (s),Waktu UMAP (s),Waktu Clustering (s),Total Waktu (s)
+IndoBERT + UMAP + HDBSCAN,0.5374591946601868,0.566085235146222,99,408,23.762376237623762,40.68474189999961,0.004105799999706505,9.196907100000317,0.3322070000003805,50.21796180000001

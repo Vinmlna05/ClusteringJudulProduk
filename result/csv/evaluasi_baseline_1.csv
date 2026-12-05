@@ -1,0 +1,2 @@
+﻿Konfigurasi,Silhouette Score,Davies-Bouldin Index,Jumlah Cluster,Jumlah Noise,Noise (%),Waktu TF-IDF (s),Waktu Clustering (s),Waktu Pencarian Parameter (s),Total Waktu (s)
+TF-IDF + HDBSCAN,0.002794088470530737,3.123669111195188,2,724,42.166569598136284,0.0628868999997394,33.229098499999964,531.2738615999997,33.2919853999997

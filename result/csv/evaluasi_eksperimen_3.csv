@@ -1,0 +1,2 @@
+﻿Konfigurasi,Silhouette Score,Davies-Bouldin Index,Jumlah Cluster,Jumlah Noise,Noise (%),Waktu IndoBERT (s),Waktu SVD (s),Waktu Normalisasi (s),Waktu Clustering (s),Total Waktu (s)
+IndoBERT + SVD + HDBSCAN,0.1116844117641449,1.3299213983138116,2,29,1.68899242865463,41.65724509999927,0.21924630000012257,0.004417299999659008,0.5926107000004777,42.47351939999953
